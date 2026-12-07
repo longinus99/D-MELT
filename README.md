@@ -2,7 +2,7 @@
 
 <h3 align="center">Dirichlet Process Mixture-Guided Embedding Learning via Two-Stage Training for scRNA-seq Clustering</h3>
 
-<p align="center">[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)</p>
+<p align="center"><a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-yellow.svg"></a></p>
 
 <p align="center"><em>Learn cell embeddings and infer the number of clusters directly from single-cell gene expression.</em></p>
 
