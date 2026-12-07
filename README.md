@@ -2,6 +2,8 @@
 
 <h3 align="center">Dirichlet Process Mixture-Guided Embedding Learning via Two-Stage Training for scRNA-seq Clustering</h3>
 
+<p align="center">[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)</p>
+
 <p align="center"><em>Learn cell embeddings and infer the number of clusters directly from single-cell gene expression.</em></p>
 
 <p align="center">
@@ -154,3 +156,8 @@ HNSCC used `--dropout 0.95`. All other datasets used the default dropout.
 | `--temperature` | 1.0 | 0.9 | 1.0 | 0.9 | 0.9 |
 
 ## 📖 Citation
+
+
+## 📄 License
+
+This project is licensed under the [MIT License](LICENSE).
